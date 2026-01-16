@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pitha ghor</title>
+    <style>
+        form.basic-info label
+        {
+            display: inline-block;
+            width: 100px;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+
+
+    </header>
+    <main>
+        <selection>
+            <h1>Welcome to Pitha Ghor!</h1>
+            <p>This is the best place to find delicious pithas.</p>
+            <form>
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required><br>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required><br>
+
+                <fieldset>
+                    <legend>Choose your favorite pitha info:</legend>
+                    <select id="pitha" name="pitha">
+                        <option value="bhapa">Bhapa Pitha</option>
+                        <option value="chitoi">Chitoi Pitha</option>
+                        <option value="patishapta">Patishapta</option>
+                        <option value="puli">Puli Pitha</option>
+                    </select><br>
+                    <legend>selection vorta</legend>
+                    <input type="checkbox" id="alu" name="vorta" value="shotki">
+                    <label for="shotki">shutki Vorta</label><br>
+
+                    <legend>selection vorta</legend>
+                    <input type="checkbox" id="alu" name="vorta" value="shorisa">
+                    <label for="shorisa">shorisa Vorta</label><br>
+
+                    <input type="submit" value="Submit">
+
+                </fieldset>
+                <fieldset>
+                    <legend>Choose your favorite drink:</legend>
+                    <input type="radio" id="tea" name="drink" value="tea">
+                    <label for="tea">Tea</label><br>
+                    <input type="radio" id="coffee" name="drink" value="coffee">
+                    <label for="coffee">Coffee</label><br>
+                    <input type="radio" id="milk" name="drink" value="milk">
+                    <label for="milk">Milk</label><br>
+                    <input type="submit" value="Submit">
+                </fieldset>
+
+                <fieldset>
+                    <legend>
+                        <p>extra info</p>
+                        <textarea cols="50" rows="4"></textarea>
+                    </legend>
+                </fieldset>
+                
+            </form>
+        </selection>
+    </main>
+    <footer>
+        <p>&copy; 2024 Pitha Ghor. All rights reserved.</p>
+    </footer>
+    
+</body>
+</html>

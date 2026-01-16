@@ -1,0 +1,24 @@
+.hero-container
+{
+display: flex;
+align-items: center;
+justify-content: center;
+background-color:aqua;
+padding: 25px;
+font-size:2.25em ;
+}
+.hero-container img{
+    width: 100%;
+   
+}
+.hero-container button{
+    background-color: blue;
+    padding: 20px 20px;
+}
+
+body
+{
+    max-width: 1270px;
+    background-color: aquamarine;
+    margin: auto;
+}
